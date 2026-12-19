@@ -16,8 +16,9 @@ I use this space to turn ideas into useful things and to document the thinking b
 
 ## Selected work
 
-| Resource | What it covers |
+| Project / resource | What it does |
 | --- | --- |
+| [Markdown Link Checker](tools/markdown-link-checker/README.md) | A dependency-free Python CLI for validating local links in Markdown, with tests and CI. |
 | [Markdown field guide](tutorials/markdown-basics.md) | A concise reference for readable project documentation. |
 | [GitHub workflow notes](GITHUB_WORKFLOW_PRACTICE.md) | Branching, commits, pull requests, and collaborative delivery. |
 
@@ -30,7 +31,7 @@ I use this space to turn ideas into useful things and to document the thinking b
 
 ## Current direction
 
-This repository is a home for practical notes around developer workflows, documentation, and the craft of building in public. More substantial work will be highlighted here as it is ready to share.
+This repository is a home for practical notes around developer workflows, documentation, and small utilities. I highlight work here as it becomes useful and ready to share.
 
 ## Explore
 
