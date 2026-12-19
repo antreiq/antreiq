@@ -1,17 +1,44 @@
-# Hello! 👋
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="Antreiq — building, exploring, sharing" width="100%" />
+</div>
 
-## My first GitHub tutorial
+<p align="center">
+  <strong>Independent by default. Curious by design.</strong>
+  <br />
+  Practical work, thoughtful experiments, and clear documentation.
+</p>
 
-This repository demonstrates the core GitHub workflow:
+---
 
-1. **Create a branch** — make changes safely without editing `main` directly.
-2. **Commit changes** — save a focused snapshot with a descriptive message.
-3. **Open a pull request** — propose merging the branch into `main` and review the diff.
-4. **Merge the pull request** — incorporate the change into `main`.
+## Hello, I'm Antreiq.
 
-## Beginner exercises
+I use this space to turn ideas into useful things and to document the thinking behind the work. I value clear communication, deliberate execution, and solutions that remain understandable after the first release.
 
-- [Markdown basics](tutorials/markdown-basics.md) — headings, formatting, links, lists, tables, code blocks, and task lists.
-- [GitHub workflow practice](GITHUB_WORKFLOW_PRACTICE.md) — branches, commits, pull requests, and merging.
+## Selected work
 
-Start with the [GitHub Skills catalog](https://skills.github.com/) for the interactive courses.
+| Resource | What it covers |
+| --- | --- |
+| [Markdown field guide](tutorials/markdown-basics.md) | A concise reference for readable project documentation. |
+| [GitHub workflow notes](GITHUB_WORKFLOW_PRACTICE.md) | Branching, commits, pull requests, and collaborative delivery. |
+
+## Working principles
+
+- **Clarity first** — make the purpose and the next step obvious.
+- **Small, deliberate changes** — keep work reviewable and easy to maintain.
+- **Useful over ornamental** — add complexity only when it earns its place.
+- **Document the important parts** — leave context that helps the next person.
+
+## Current direction
+
+This repository is a home for practical notes around developer workflows, documentation, and the craft of building in public. More substantial work will be highlighted here as it is ready to share.
+
+## Explore
+
+- [Browse the repository](https://github.com/antreiq/antreiq)
+- [Read the GitHub Skills catalog](https://skills.github.com/)
+
+---
+
+<p align="center">
+  <sub>Thanks for stopping by.</sub>
+</p>
