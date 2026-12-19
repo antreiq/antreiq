@@ -14,7 +14,7 @@ from urllib.parse import unquote, urlsplit
 
 FENCE_RE = re.compile(r"^\s*([~]{3,}|[\x60]{3,})")
 INLINE_CODE_RE = re.compile(r"[\x60]+.*?[\x60]+")
-LINK_RE = re.compile(r"!?[[][^]]*[]]\(\s*(<[^>]+>|[^\s)]+)")
+LINK_RE = re.compile(r"!?([^\]]*\[[^\]]*\])\(\s*(<[^>]+>|[^\s)]+)")
 EXCLUDED_DIRS = {".git", ".venv", "node_modules", "__pycache__"}
 
 
@@ -47,7 +47,7 @@ def markdown_targets(lines: Iterable[str]) -> Iterable[tuple[int, str]]:
 
         visible_line = INLINE_CODE_RE.sub("", line)
         for match in LINK_RE.finditer(visible_line):
-            raw_target = match.group(1)
+            raw_target = match.group(2)
             target = raw_target[1:-1] if raw_target.startswith("<") else raw_target
             target = html.unescape(target).replace(r"\(", "(").replace(r"\)", ")")
             yield line_number, target
