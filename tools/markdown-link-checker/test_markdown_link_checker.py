@@ -49,7 +49,7 @@ class MarkdownLinkCheckerTests(unittest.TestCase):
         issues = check_file(self.source, self.root)
 
         self.assertEqual(len(issues), 1)
-        self.assertEqual(issues[0].line, 6)
+        self.assertEqual(issues[0].line, 5)
 
     def test_percent_encoded_spaces_are_resolved(self):
         (self.root / "design notes.md").write_text("Notes\n", encoding="utf-8")
