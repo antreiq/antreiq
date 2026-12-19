@@ -9,4 +9,9 @@ This repository demonstrates the core GitHub workflow:
 3. **Open a pull request** — propose merging the branch into `main` and review the diff.
 4. **Merge the pull request** — incorporate the change into `main`.
 
-Completed as a hands-on exercise in `hello-world-tutorial`.
+## Beginner exercises
+
+- [Markdown basics](tutorials/markdown-basics.md) — headings, formatting, links, lists, tables, code blocks, and task lists.
+- [GitHub workflow practice](GITHUB_WORKFLOW_PRACTICE.md) — branches, commits, pull requests, and merging.
+
+Start with the [GitHub Skills catalog](https://skills.github.com/) for the interactive courses.
