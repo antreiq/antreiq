@@ -1,0 +1,32 @@
+name: Quality checks
+
+on:
+  push:
+    branches:
+      - main
+      - profile-refresh
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  markdown-link-checker:
+    name: Tests and documentation links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tools/markdown-link-checker -p "test_*.py" -v
+
+      - name: Check repository Markdown links
+        run: python tools/markdown-link-checker/markdown_link_checker.py --root .
