@@ -8,6 +8,10 @@
   Practical work, thoughtful experiments, and clear documentation.
 </p>
 
+<p align="center">
+  <img src="https://github.com/antreiq/antreiq/actions/workflows/quality.yml/badge.svg" alt="Quality checks" />
+</p>
+
 ---
 
 ## Hello, I'm Antreiq.
